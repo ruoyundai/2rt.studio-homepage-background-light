@@ -1,0 +1,5 @@
+{
+  "name": "Lumina Flow Interactive Shader",
+  "description": "An advanced interactive gradient shader with noise-based rotation, sine-wave warping, and real-time mouse interactivity. Fully customizable color palettes and motion parameters.",
+  "requestFramePermissions": []
+}
